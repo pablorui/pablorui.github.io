@@ -2,11 +2,11 @@
 
 ![El PC encendido sobre el escritorio](og.jpg)
 
-Un portfolio en 3D: una torre de PC que se enciende, se abre y se desmonta. Cada pieza cuenta una parte de mi camino.
+Portfolio interactivo en 3D: una torre de ordenador que se enciende, se abre y se desmonta. Cada componente presenta una parte de mi trayectoria profesional.
 
-**Verlo:** https://pablorui.github.io/
+**Enlace:** https://pablorui.github.io/
 
-## Qué se puede hacer
+## Funcionalidades
 
 - Encender el PC y pulsar cada pieza: CPU (sobre mí), RAM (trayectoria), SSD (aprendizajes), NPU (inteligencia artificial), GPU (proyectos) y fuente (contacto).
 - Seguir la visita guiada.
@@ -15,8 +15,8 @@ Un portfolio en 3D: una torre de PC que se enciende, se abre y se desmonta. Cada
 - Descargar el CV en PDF, en los dos idiomas.
 - Leerlo todo como texto, también sin WebGL.
 
-## Cómo está hecho
+## Desarrollo técnico
 
-Una sola página, `index.html`, con [three.js](https://threejs.org/) y JavaScript, sin compilación. El CV se genera con [jsPDF](https://github.com/parallax/jsPDF). Hecho con ayuda de IA.
+Una sola página, `index.html`, con [three.js](https://threejs.org/) y JavaScript, sin compilación. El CV se genera con [jsPDF](https://github.com/parallax/jsPDF). Desarrollado con el apoyo de herramientas de inteligencia artificial.
 
-Para verlo en tu equipo, abre `index.html` en el navegador (necesita conexión para cargar three.js).
+Para verlo en local, abra `index.html` en el navegador (necesita conexión para cargar three.js).
