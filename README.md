@@ -8,7 +8,7 @@ Un portfolio en 3D: una torre de PC que se enciende, se abre y se desmonta. Cada
 
 ## Qué se puede hacer
 
-- Encender el PC y pulsar cada pieza: CPU (sobre mí), RAM (trayectoria), SSD (aprendizajes), GPU (proyectos) y fuente (contacto).
+- Encender el PC y pulsar cada pieza: CPU (sobre mí), RAM (trayectoria), SSD (aprendizajes), NPU (inteligencia artificial), GPU (proyectos) y fuente (contacto).
 - Seguir la visita guiada.
 - Escribir en la terminal del monitor. Empieza por `ayuda`.
 - Cambiar entre español e inglés, y entre noche y día.
